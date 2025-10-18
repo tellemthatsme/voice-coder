@@ -1,0 +1,24 @@
+# Voice Coder - 2-Way Voice Coding System
+# Python 3.8+ required
+
+# Speech Recognition (Voice Input)
+SpeechRecognition>=3.10.0
+pyaudio>=0.2.13
+
+# Text-to-Speech (Voice Output)
+pyttsx3>=2.90
+
+# AI Integration
+openai>=1.0.0
+requests>=2.31.0
+
+# Optional: Offline Speech Recognition
+# pocketsphinx>=5.0.0
+
+# Optional: Better audio handling
+# pyaudio-fork>=0.2.11
+
+# For installation on different platforms:
+# Windows: pip install pipwin && pipwin install pyaudio
+# Mac: brew install portaudio && pip install pyaudio
+# Linux: sudo apt-get install portaudio19-dev python3-pyaudio
